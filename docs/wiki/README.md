@@ -1,6 +1,6 @@
 # BANANA — Lean formalisation of parity obstructions to precompact Ramsey expansions
 
-This wiki accompanies *Parity obstructions to precompact Ramsey expansions* by Sofia Brenner, Jan Hubička, Colin Jahel and Jaroslav Nešetřil. It explains the mathematics checked in the Lean companion, the representations used for finite structures and their limits, and the precise boundaries of the formalisation. It is intended for readers of the article as well as mathematicians who wish to reuse the library.
+This wiki accompanies [*Parity obstructions to precompact Ramsey expansions*](https://arxiv.org/abs/2611.38698) by Sofia Brenner, Jan Hubička, Colin Jahel and Jaroslav Nešetřil. It explains the mathematics checked in the Lean companion, the representations used for finite structures and their limits, and the precise boundaries of the formalisation. It is intended for readers of the article as well as mathematicians who wish to reuse the library.
 
 ## Read the formalisation
 
